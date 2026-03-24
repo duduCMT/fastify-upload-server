@@ -21,7 +21,8 @@ TODO
 
 - [Docker](https://docs.docker.com/) to setup
 - [NodeJS](https://nodejs.org/en) with Typescript
-- [Fastify](https://fastify.dev/) for API
+- [Fastify](https://fastify.dev/) to API
+- [Biome](https://biomejs.dev/) to code organization
 <!--
 - [PostgresSQL](https://www.postgresql.org/) to Database
 - [Prisma](https://www.prisma.io/) to Database ORM
