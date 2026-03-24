@@ -23,8 +23,8 @@ TODO
 - [NodeJS](https://nodejs.org/en) with Typescript
 - [Fastify](https://fastify.dev/) to API
 - [Biome](https://biomejs.dev/) to code organization
-<!--
 - [PostgresSQL](https://www.postgresql.org/) to Database
+<!--
 - [Prisma](https://www.prisma.io/) to Database ORM
 - [Vitest](https://vitest.dev/) to Tests
   -->
@@ -49,13 +49,13 @@ Install Dependencies With:
 npm install
 ```
 
-<!--
 Execute the Docker Container with the following command:
 
 ```sh
 docker compose up -d
 ```
 
+<!--
 To create the database, use the following command:
 
 ```sh
@@ -75,13 +75,13 @@ To run the project without developer mode, use:
 ```sh
 npm run build && npm start
 ```
+-->
 
 To stop the Docker Container, run the following command:
 
 ```sh
 docker compose stop
 ```
--->
 
 <!--
 ## Prisma
